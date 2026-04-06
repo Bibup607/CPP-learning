@@ -45,11 +45,3 @@
 | **IDE** | CLion / Visual Studio |
 | **Сборка** | CMake |
 | **Отладка** | GDB / LLDB |
-
----
-
-## 🚀 Как запустить
-
-1. Клонируйте репозиторий:
-   ```bash
-   git clone [https://github.com/ВАШ_НИК/cpp-mastery.git](https://github.com/ВАШ_НИК/cpp-mastery.git)
